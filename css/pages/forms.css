@@ -1,0 +1,208 @@
+/* ==========================================================================
+   FORMULARIOS - Estilos de Login y Checkout
+   ========================================================================== */
+
+/* 1. CONTENEDOR PRINCIPAL (Centrado en pantalla) */
+.form-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh; /* Centra el formulario verticalmente */
+    padding: 20px;
+}
+
+/* 2. LA TARJETA DEL FORMULARIO */
+.auth-form {
+    background-color: var(--color-blanco);
+    width: 100%;
+    max-width: 400px; /* Ancho controlado */
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    border: 1px solid #eee;
+}
+
+.auth-form h1 {
+    font-family: var(--font-heading);
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+    color: var(--color-texto);
+}
+
+/* 3. GRUPOS DE ENTRADA (Label + Input) */
+.form-group {
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.form-group label {
+    font-family: var(--font-body);
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* 4. INPUTS ESTANDARIZADOS */
+.form-input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e1e1e1;
+    border-radius: 10px;
+    font-family: var(--font-body);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-input:focus {
+    border-color: var(--color-acento-claro);
+    box-shadow: 0 0 8px rgba(62, 69, 239, 0.2);
+    outline: none;
+}
+
+/* 5. BOTÓN DEL FORMULARIO */
+.btn-form {
+    width: 100%;
+    padding: 14px;
+    font-size: 1rem;
+    text-transform: uppercase;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-top: 1rem;
+    background-color: var(--color-acento);
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.btn-form:hover {
+    background-color: var(--color-acento-claro);
+    color: #fff;
+}
+
+/* 6. ENLACES DE AYUDA (¿Olvidaste tu contraseña?, etc.) */
+.form-footer {
+    margin-top: 1.5rem;
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+.form-footer a {
+    color: var(--color-acento-claro);
+    font-weight: bold;
+}
+
+/* --- CARDS DE PRODUCTOS (estilo similar a índice) --- */
+#producto-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem 3.5rem;
+    align-items: start;
+    justify-items: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.tarjeta-producto {
+    background: #f1f0f0a8;
+    border-radius: 14px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.6rem;
+    text-align: center;
+}
+
+.product-ring {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 2px solid #bfbfbf;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+}
+
+.product-ring img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.tarjeta-producto h3 {
+    margin: 0;
+    font-size: 1.15rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #0b0b0b;
+    margin-top: 0.8rem;
+}
+
+.tarjeta-producto p {
+    margin: 0;
+    font-weight: 700;
+    color: #222;
+}
+
+/* Price styles: original (crossed) and discounted */
+.old-price {
+    text-decoration: line-through;
+    color: #888;
+    margin-right: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+.new-price {
+    color: var(--color-acento-claro, #e60023);
+    font-weight: 800;
+    font-size: 1rem;
+}
+
+.tarjeta-producto button {
+    margin-top: 8px;
+    padding: 10px 16px;
+    background: var(--color-acento-claro, #3e45ef);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* Totals box (used on cart page) */
+#totales {
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Make tarjeta-producto horizontal when used in cart */
+.tarjeta-producto.cart-row {
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    gap:1rem;
+    padding:1rem;
+}
+
+/* Ensure cart rows take full width and have spacing between them */
+#producto-container[style] .tarjeta-producto.cart-row,
+.cart-list .tarjeta-producto.cart-row {
+    width: 100%;
+    margin-bottom: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    background: #fff;
+}
+
+@media (max-width: 992px) {
+    #producto-container { grid-template-columns: repeat(2, 1fr); gap: 2.2rem }
+}
+
+@media (max-width: 560px) {
+    #producto-container { grid-template-columns: 1fr; gap: 1.5rem }
+    .product-ring { width: 150px; height: 150px; border-width: 5px }
+    .product-ring img { width: 110px; height: 110px }
+    .tarjeta-producto h3 { font-size: 1rem }
+}

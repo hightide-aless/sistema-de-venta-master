@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/base.css">
+    <link rel="stylesheet" href="/css/components.css">
+    <link rel="stylesheet" href="/css/layout.css">
+    <link rel="stylesheet" href="/css/pages/forms.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Questrial&display=swap" rel="stylesheet">
+    <link rel="icon" href="/images/icon.png">
+    <script src="/js-articulos/articulos.js"></script>
+    <script src="/js-articulos/common.js"></script>
+    <script src="/js-articulos/pantalones.js" defer></script>
+    <script src="/js/toast.js"></script>
+    <script src="/js/auth.js"></script>
+    <script src="/js/user.js"></script>
+    <script src="/js/logica-carrito.js" defer></script>
+    <script src="/js/search.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <title>STREET N STYLE - PANTALONES</title>
+</head>
+<body>
+    <header class="header">
+        <header class="header-2">
+            <article class="article-header-1">
+                <a href="../../index.html" aria-label="Ir a la página principal">
+                    <img class="logo" src="/assets/ui/logo.png" alt="">
+                    </a>
+                <section class="section-header-1">
+                    <h1 class="audiowide-regular">STREET N STYLE</h1>
+                    <h4 class="questrial-regular">Moda urbana auténtica</h4>
+                </section>
+                
+            </article>
+
+            
+            <div class="header-actions" aria-label="Acciones del header">
+                <a href="../login.html" class="action-btn" aria-label="Ir al perfil">
+                    <img class="icons" src="/assets/ui/profile.png" alt="Perfil">
+                </a>
+                <a href="../cart.html" class="action-btn" aria-label="Ver carrito">
+                    <img class="icons" src="/assets/ui/cart.png" alt="Carrito">
+                </a>
+                <button id="search-icon" class="action-btn search-icon" aria-label="Abrir búsqueda">
+                    <img class="icons" src="/assets/ui/search.png" alt="Buscar">
+                </button>
+                <div id="search-bar" class="hidden" role="search" aria-hidden="true">
+                    <input type="text" id="search-input" placeholder="¿Qué buscas?" class="search-input" aria-label="Buscar productos">
+                    <button id="search-button" class="search-button action-btn">Buscar</button>
+                </div>
+            </div>
+        </header>
+
+    </header>
+    <main><section id="producto-container"></section></main>
+    <img class="bg-img" src="/assets/ui/transp-bg.jpg" alt="Fondo de la página principal">
+    <footer class="footer">
+
+        <article class="info-footer-1">    
+            <article class="logo-footer">
+                <img class="logo-footer" src="/assets/ui/logo.png" alt="">
+            </article>
+            <article class="footer-name">
+                <h2 class="audiowide-regular">STREET N STYLE</h2>
+                <h4 class="questrial-regular">Moda urbana auténtica</h4>
+            </article>
+
+        </article>
+
+        <article class="info-footer-1 text-center">
+            <h3 class="audiowide-regular">INFORMATION</h3>
+            <br>
+            <h4 class="questrial-regular">En Street 'n' Style, nos enorgullecemos de encontrar las mejores marcas underground que nunca has visto. Mostramos el talento oculto en el mundo de la moda urbana con novedades semanales seleccionadas por nuestros expertos creadores de tendencias. Nos esforzamos por demostrarte que tu armario puede ser genial sin gastar una fortuna.</h4>
+            <br>
+            <h4 class="questrial-regular">© 2025 STREET 'N' STYLE, VEN. Todos los derechos reservados.</h4>
+        </article>
+    </footer>
+</body>
+</html>

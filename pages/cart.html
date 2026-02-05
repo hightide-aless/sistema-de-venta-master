@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/base.css">
+    <link rel="stylesheet" href="/css/components.css">
+    <link rel="stylesheet" href="/css/layout.css">
+    <link rel="stylesheet" href="/css/pages/forms.css">
+    <link rel="icon" href="/images/icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Questrial&display=swap" rel="stylesheet">
+    <title>INICIO DE SESIÓN - STREET N STYLE</title>
+    <script src="/js/toast.js"></script>
+    <script src="/js/auth.js"></script>
+    <script src="/js/user.js"></script>
+    <script src="/js/cart.js"></script>
+    <script src="/js/logica-carrito.js"></script>
+    <script src="/js/search.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>CARRITO - STREET N STYLE</title>
+</head>
+<body>
+    <header class="header">
+        <header class="header-2">
+            <article class="article-header-1">
+                <a href="/index.html"><img class="logo" src="/assets/ui/logo.png" alt=""></a>
+                <section class="section-header-1">
+                    <h1 class="audiowide-regular">STREET N STYLE</h1>
+                    <h4 class="questrial-regular">Moda urbana auténtica</h4>
+                </section>
+                
+            </article>
+
+            
+            <div class="header-actions" aria-label="Acciones del header">
+                <a href="/pages/login.html" class="action-btn" aria-label="Ir al perfil">
+                    <img class="icons" src="/assets/ui/profile.png" alt="Perfil">
+                </a>
+                <button id="search-icon" class="action-btn search-icon" aria-label="Abrir búsqueda">
+                    <img class="icons" src="/assets/ui/search.png" alt="Buscar">
+                </button>
+                <div id="search-bar" class="hidden" role="search" aria-hidden="true">
+                    <input type="text" id="search-input" placeholder="¿Qué buscas?" class="search-input" aria-label="Buscar productos">
+                    <button id="search-button" class="search-button action-btn">Buscar</button>
+                </div>
+            </div>   
+        </header>
+
+
+    </header>
+
+    <main>
+    <img class="bg-img" src="/assets/ui/outfitters.jpg" alt="">    
+        <section style="max-width:1200px;margin:2rem auto;padding:0 1rem;">
+            <h2 class="audiowide-title" style="text-align:center;margin-bottom:1rem;">Carrito de compras</h2>
+            <div style="display:flex;gap:2rem;align-items:flex-start;flex-wrap:wrap;">
+                <div style="flex:1;min-width:320px;">
+                    <div id="carrito-vacio" style="display:none;text-align:center;padding:2rem;background:#fff;border-radius:12px;">No has seleccionado ningun producto<br><br><a class="btn-form" href="/index.html">Agregar producto</a></div>
+                    <section id="producto-container" style="display:flex;flex-direction:column;gap:12px;"></section>
+                </div>
+                <aside id="totales" style="width:320px;background:#111;color:#fff;padding:1.4rem;border-radius:12px;">
+                    <h3 style="margin-top:0;">Resumen</h3>
+                    <p>Unidades: <span id="unidades">0</span></p>
+                    <p>Precio Total: $<span id="precio">0</span></p>
+                    <div style="display:flex;gap:8px;margin-top:1rem;">
+                        <button id="reiniciar" class="btn-form" style="flex:1;background:#fff;color:#000;border-radius:8px;">Reiniciar Carrito</button>
+                        <a href="./compra.html" id="comprar-btn" class="btn-form" style="flex:1;text-align:center;display:inline-block;border-radius:10px;color:#000;">Comprar</a>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+        <footer class="footer">
+
+        <article class="info-footer-1">    
+            <article class="logo-footer">
+                <img class="logo-footer" src="/assets/ui/logo.png" alt="">
+            </article>
+            <article class="footer-name">
+                <h2 class="audiowide-regular">STREET N STYLE</h2>
+                <h4 class="questrial-regular">Moda urbana auténtica</h4>
+            </article>
+
+        </article>
+
+        <article class="info-footer-1 text-center">
+            <h3 class="audiowide-regular">INFORMATION</h3>
+            <br>
+            <h4 class="questrial-regular">En Street 'n' Style, nos enorgullecemos de encontrar las mejores marcas underground que nunca has visto. Mostramos el talento oculto en el mundo de la moda urbana con novedades semanales seleccionadas por nuestros expertos creadores de tendencias. Nos esforzamos por demostrarte que tu armario puede ser genial sin gastar una fortuna.</h4>
+            <br>
+            <h4 class="questrial-regular">© 2025 STREET 'N' STYLE, VEN. Todos los derechos reservados.</h4>
+        </article>
+    </footer>
+</body>
+</html>
