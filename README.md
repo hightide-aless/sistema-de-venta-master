@@ -88,19 +88,6 @@ Files to review when changing behavior:
 **Security & Production Notes**
 
 - This project stores user and cart data in the browser for demonstration. Do not use the current client-side authentication or storage approach in production.
-- If you add a backend, secure authentication, payments, and server-side validation are required.
-
-**Contributing**
-
-- Fork the repository, create a feature branch, and open a pull request with a clear description of changes.
-- Include screenshots or short videos for UI changes and list manual test steps.
-
-**License**
-
-No license file is present in this repository. Add a `LICENSE` if you intend to make the project public with a chosen license (e.g., MIT).
+- In case of expanding this project in the future, add first a backend, secure authentication, payments, and server-side validation.
 
 ---
-
-If you want, I can also:
-- run the site locally and validate pages, or
-- add a short CONTRIBUTING guide and a sample `LICENSE` file.
