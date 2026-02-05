@@ -1,5 +1,5 @@
 <p align="center">
-    <img alt="Street n Style" src="/images/logo.png" width="260" height="250" style="max-width: 100%;">
+    <img alt="Street n Style" src="/assets/ui/logo.png" width="260" height="250" style="max-width: 100%;">
 </p>
 
 <div align="center">
